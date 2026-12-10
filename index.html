@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101820"><title>NFS Tour & Travels | All India Taxi Booking</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><a class="logo" href="#">NFS <span>TOUR & TRAVELS</span></a><nav><a href="#services">Services</a><a href="#booking">Book a Taxi</a><a href="#contact">Contact</a><a href="/admin">Admin</a></nav></header>
+<section class="hero"><div class="hero-inner"><p class="eyebrow">SAFE • RELIABLE • COMFORTABLE</p><h1>Your Journey,<br>Our Responsibility.</h1><p>Local, outstation and airport taxi services from Patna to destinations across India. Share your trip details and our team will contact you with the fare.</p><a class="btn" href="#booking">BOOK YOUR TAXI</a></div></section>
+<main>
+<section class="booking-wrap" id="booking"><div class="booking panel"><div class="section-head"><p class="eyebrow">QUICK & EASY</p><h2>Book Your Ride</h2><p>Submit your request. Fare and availability will be confirmed by our team.</p></div>
+<form id="bookingForm"><div class="form-grid">
+<div><label for="name">Full Name *</label><input id="name" required maxlength="100" placeholder="Enter your name"></div>
+<div><label for="phone">Mobile Number *</label><input id="phone" required inputmode="tel" maxlength="18" placeholder="Enter mobile number"></div>
+<div><label for="pickup">Pickup Location *</label><input id="pickup" required maxlength="180" placeholder="Pickup city / address"></div>
+<div><label for="drop">Drop Location *</label><input id="drop" required maxlength="180" placeholder="Destination city / address"></div>
+<div><label for="date">Travel Date *</label><input id="date" type="date" required></div>
+<div><label for="time">Pickup Time *</label><input id="time" type="time" required></div>
+<div><label for="trip">Trip Type *</label><select id="trip"><option>One Way</option><option>Round Trip</option><option>Local Rental</option><option>Airport Transfer</option></select></div>
+<div><label for="cab">Choose Vehicle *</label><select id="cab"><option>Sedan</option><option>SUV</option><option>Innova</option><option>Tempo Traveller</option><option>Need recommendation</option></select></div>
+</div><div class="full"><label for="notes">Additional Requirements</label><textarea id="notes" rows="3" maxlength="1000" placeholder="Passengers, luggage or other details"></textarea></div>
+<button class="btn submit" id="submitBtn">SEND BOOKING REQUEST</button><p class="small">No fare is charged at this stage. We will contact you to confirm the price and availability.</p><p id="message" role="status" class="message"></p></form></div></section>
+<section class="section" id="services"><div class="section-head"><p class="eyebrow">TRAVEL YOUR WAY</p><h2>Our Services</h2><p>Choose a ride for every kind of journey.</p></div><div class="cards">
+<article class="card"><div class="icon">🚕</div><h3>Local Taxi</h3><p>City rides, appointments and hourly rentals.</p></article>
+<article class="card"><div class="icon">🛣️</div><h3>Outstation Trips</h3><p>One-way and round-trip journeys across India.</p></article>
+<article class="card"><div class="icon">✈️</div><h3>Airport Transfer</h3><p>Airport pickup and drop with advance requests.</p></article>
+<article class="card"><div class="icon">🚘</div><h3>Premium Cars</h3><p>Sedan, SUV and Innova options for your comfort.</p></article>
+<article class="card"><div class="icon">👨‍👩‍👧‍👦</div><h3>Group Travel</h3><p>Tempo Traveller options for families and groups.</p></article>
+<article class="card"><div class="icon">📍</div><h3>All India Service</h3><p>Send your route and we will check availability.</p></article>
+</div></section>
+<section class="band"><div class="section"><div class="section-head"><p class="eyebrow">SIMPLE PROCESS</p><h2>How It Works</h2></div><div class="steps"><div><b>01</b><h3>Send Details</h3><p>Fill the booking form with your trip information.</p></div><div><b>02</b><h3>Get a Fare</h3><p>Our team contacts you with fare and availability.</p></div><div><b>03</b><h3>Confirm & Travel</h3><p>Confirm with our team and get ready for your ride.</p></div></div></div></section>
+<section class="section contact" id="contact"><p class="eyebrow">WE'RE HERE TO HELP</p><h2>Contact NFS Tour & Travels</h2><p>Patna, Bihar • Taxi booking across India</p><p class="contact-number">+91 79708 52568</p><a class="btn" href="https://wa.me/917970852568?text=Hello%20NFS%20Tour%20%26%20Travels%2C%20I%20want%20to%20enquire%20about%20a%20taxi." target="_blank" rel="noopener">CHAT ON WHATSAPP</a><a class="call" href="tel:+917970852568">Call Now</a></section>
+</main><footer><a class="logo" href="#">NFS <span>TOUR & TRAVELS</span></a><p>Patna, Bihar • All India Taxi Booking</p><p>© <span id="year"></span> NFS Tour & Travels. All rights reserved.</p></footer>
+<a class="float-wa" href="https://wa.me/917970852568" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
+<script src="/app.js"></script></body></html>
